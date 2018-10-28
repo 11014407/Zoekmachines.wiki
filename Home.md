@@ -1,0 +1,21 @@
+Jop Keuning		11014407
+Stefan Houben		11000341
+Marijn Biekart 		11032278
+
+https://docs.google.com/presentation/d/162Ny6gJON8nzRXXTbB14kN0zAzYpEWwN_MQvJAWEdj8/edit?usp=sharing
+
+Table of contents:
+
+1. Search as we know it from Google
+
+2. Advanced search
+
+3. Wordcloud
+
+4.Timeline
+
+
+5. Faceted search
+
+6. Evaluation
+
