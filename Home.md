@@ -10,7 +10,7 @@ Table of contents:
 
 2. [Advanced search](https://github.com/11014407/Zoekmachines.wiki.git)
 
-3. Wordcloud
+3. [Wordcloud](https://github.com/11014407/Zoekmachines.wiki.git)
 
 4. Timeline
 
