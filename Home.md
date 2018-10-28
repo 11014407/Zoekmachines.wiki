@@ -14,7 +14,7 @@ Table of contents:
 
 4. [Timeline](https://github.com/11014407/Zoekmachines.wiki.git)
 
-5. Faceted search
+5. [Faceted search](https://github.com/11014407/Zoekmachines.wiki.git)
 
 6. [Evaluation](https://github.com/11014407/Zoekmachines.wiki.git)
 
