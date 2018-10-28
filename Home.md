@@ -16,5 +16,5 @@ Table of contents:
 
 5. Faceted search
 
-6. Evaluation
+6. [Evaluation](https://github.com/11014407/Zoekmachines.wiki.git)
 
