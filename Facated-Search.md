@@ -1,0 +1,1 @@
+Like the advanced search, we were unable to impliment Faceted search due to a combination of time constraints and trouble getting it to work
