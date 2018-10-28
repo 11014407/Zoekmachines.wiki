@@ -6,14 +6,13 @@ https://docs.google.com/presentation/d/162Ny6gJON8nzRXXTbB14kN0zAzYpEWwN_MQvJAWE
 
 Table of contents:
 
-1. Search as we know it from Google
+1. [Search as we know it from Google](https://github.com/11014407/Zoekmachines.wiki.git)
 
 2. Advanced search
 
 3. Wordcloud
 
-4.Timeline
-
+4. Timeline
 
 5. Faceted search
 
