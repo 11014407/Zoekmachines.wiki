@@ -8,7 +8,7 @@ Table of contents:
 
 1. [Search as we know it from Google](https://github.com/11014407/Zoekmachines.wiki.git)
 
-2. 
+2. [Advanced search](https://github.com/11014407/Zoekmachines.wiki.git)
 
 3. Wordcloud
 
