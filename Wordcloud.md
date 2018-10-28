@@ -1,0 +1,1 @@
+To implement the wordcloud, we had to import the python WordCloud library in our notebook. We then made a wordcloud, using the top ten hits of a certain query. We removed stopwords to make the wordcloud more informative.
