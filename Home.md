@@ -12,7 +12,7 @@ Table of contents:
 
 3. [Wordcloud](https://github.com/11014407/Zoekmachines.wiki.git)
 
-4. Timeline
+4. [Timeline](https://github.com/11014407/Zoekmachines.wiki.git)
 
 5. Faceted search
 
